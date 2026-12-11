@@ -10,3 +10,15 @@ I used ChatGPT to help install the Flask application, write and understand SQL q
    and checking the index and transaction results in the terminal.
 
    //http://34.30.3.171/ for google cloud deployment
+
+Running the Application
+
+Install Flask.
+
+Run python init_db.py to create the database.
+
+Run python part3.py to create the index and demonstrate transactions.
+
+Run python project.py to start the application.
+
+Open http://127.0.0.1:5000 in a browser.
