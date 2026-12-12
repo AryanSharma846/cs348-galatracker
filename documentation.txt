@@ -5,7 +5,7 @@ describing:
 • What tasks the AI assisted with
 • How the student verified or modified the AI-generated output:
 "AI Usage"
-I used ChatGPT to help install the Flask application, write and understand python code.
+I used ChatGPT to help install the Flask application, write and understand python code/ sqllite queries such as EXPLAIN QUERY PLAN.
  and work through the indexing and transaction examples. I modified the code to keep it simple and understandable.
   I verified the AI-generated output by running the application, testing the insert, update, delete, and report features,
    and checking the index and transaction results in the terminal.
